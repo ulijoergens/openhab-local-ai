@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config-description:config-descriptions
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:config-description="https://openhab.org/schemas/config-description/v1.0.0"
+	xsi:schemaLocation="https://openhab.org/schemas/config-description/v1.0.0
+		https://openhab.org/schemas/config-description-1.0.0.xsd">
+	<config-description uri="voice:localai">
+		<parameter name="dryRun" type="boolean">
+			<label>Dry Run</label>
+			<description>Only log what would be done and leave every request to the next interpreter.</description>
+			<default>false</default>
+		</parameter>
+		<parameter name="corrections" type="text">
+			<label>Corrections</label>
+			<description>Words that speech recognition often gets wrong, as heard=meant, separated by commas.</description>
+		</parameter>
+		<parameter name="codes" type="text">
+			<label>Codes</label>
+			<description>Exact sentences that switch off all lights of a room at once, also the reserved ones, as sentence=room,
+				separated by commas. Use * for the whole house without the outdoor lights.</description>
+		</parameter>
+		<parameter name="reservedLights" type="text">
+			<label>Reserved Lights</label>
+			<description>Names of light Items, or of the groups they are in, that only codes may switch, separated by commas.
+				Use it for lights that motion sensors control.</description>
+		</parameter>
+	</config-description>
+</config-description:config-descriptions>

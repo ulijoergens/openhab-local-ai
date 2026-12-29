@@ -1,0 +1,99 @@
+# Hand-written sentences, none of them copied from the generator. Format: intent | target | location | value | sentence
+# "-" means that the part is missing, "*" that it does not matter, "+" before a target stands for "all".
+ON | lights | kitchen | - | could you get the lights on in the kitchen for me
+ON | floor lamp | - | - | Turn the floor lamp on, please.
+ON | coffee machine | - | - | start up the coffee machine
+ON | light | hallway | - | hallway light on
+ON | light | bathroom | - | Would you mind turning on the bathroom light?
+ON | fan | guest room | - | the fan in the guest room should be on
+ON | tv | - | - | switch the TV on
+ON | wled strip | - | - | turn on the wled strip
+ON | patio heater | - | - | turn on the patio heater
+ON | sternenhimmel | - | - | switch on the sternenhimmel
+ON | +lights | upstairs | - | turn on all of the lights upstairs
+OFF | lights | dining room | - | switch the dining room lights off
+OFF | +lights | - | - | all lights off
+OFF | light | office | - | Lights off in the office
+OFF | tv | living room | - | please turn the living room television off
+OFF | desk lamp | - | - | desk lamp off please
+OFF | bedside lamp | - | - | could you switch my bedside lamp off again
+OFF | dehumidifier | basement | - | shut the dehumidifier in the basement off
+OFF | +lights | outside | - | turn off all the lights outside
+OFF | tumble dryer | - | - | turn off the tumble dryer now
+OFF | light | - | - | turn of the light
+OFF | kaffeemaschine | - | - | turn off the kaffeemaschine
+SET | lights | living room | 30 percent | dim the living room lights to 30%
+SET | ceiling light | - | 50 percent | ceiling light fifty percent
+SET | lamp | bedroom | blue | make the lamp in the bedroom blue
+SET | lights | - | warm white | switch the lights to warm white
+SET | heating | bathroom | 22 degrees | put the bathroom heating at 22 degrees
+SET | thermostat | - | 21.5 | set the thermostat to 21.5
+SET | temperature | study | nineteen degrees | I'd like the temperature in the study at nineteen degrees
+SET | blinds | kitchen | 40 percent | move the kitchen blinds to 40 percent
+SET | volume | - | 25 | volume to 25
+SET | +lights | terrace | red | make all terrace lights red
+SET | led strip | - | half | led strip to half
+SET | air conditioning | - | 20 | ac to 20
+INCREASE | volume | - | - | crank up the volume a bit
+INCREASE | - | living room | - | it's a bit too dark in the living room
+INCREASE | heating | bedroom | - | turn the heating in the bedroom up a bit
+INCREASE | desk lamp | - | - | make the desk lamp brighter please
+INCREASE | temperature | - | two degrees | raise the temperature by two degrees
+DECREASE | music | - | - | turn the music down
+DECREASE | light | - | - | dim the light a little bit
+DECREASE | - | bedroom | - | it is way too hot in the bedroom
+DECREASE | brightness | - | 10 percent | lower the brightness by 10 percent
+DECREASE | volume | kitchen | - | the volume in the kitchen down please
+OPEN | blinds | bedroom | - | open the bedroom blinds
+OPEN | shutters | - | - | Shutters up!
+OPEN | curtains | living room | - | can you open the curtains in the living room
+OPEN | garage door | - | - | open the garage door
+OPEN | gate | - | - | please open the gate for the postman
+CLOSE | +shutters | - | - | close all the shutters
+CLOSE | awning | terrace | - | bring the terrace awning in
+CLOSE | garage door | - | - | shut the garage door
+CLOSE | blinds | office | - | office blinds down
+CLOSE | roof window | - | - | close the roof window it's going to rain
+STOP | blinds | - | - | stop the blinds
+STOP | - | - | - | stop
+LOCK | front door | - | - | lock the front door please
+LOCK | car | - | - | lock my car
+UNLOCK | front door | - | - | can you unlock the front door
+UNLOCK | car | - | - | unlock the car
+PLAY | music | kitchen | - | start the music in the kitchen
+PAUSE | music | - | - | pause the music
+NEXT | song | - | - | next song please
+PREVIOUS | track | - | - | go back to the previous track
+QUERY | temperature | bedroom | - | what's the temperature in the bedroom
+QUERY | garage door | - | - | is the garage door still open
+QUERY | washing machine | - | - | is the washing machine on
+QUERY | humidity | bathroom | - | how high is the humidity in the bathroom right now
+QUERY | - | living room | - | how warm is it in the living room
+QUERY | light | kitchen | - | did I leave the kitchen light on
+QUERY | solar production | - | - | what is the current solar production
+QUERY | front door | - | - | is the front door locked
+OTHER | * | * | * | turn off the lights in ten minutes
+OTHER | * | * | * | turn the heating off at 10 pm
+OTHER | * | * | * | switch everything off except the hallway light
+OTHER | * | * | * | what will the weather be like this weekend
+OTHER | * | * | * | why is the heating running
+OTHER | * | * | * | which windows are still open
+OTHER | * | * | * | tell me a story about a dragon
+OTHER | * | * | * | when was the front door last opened
+OTHER | * | * | * | turn on the light when somebody comes home
+OTHER | * | * | * | how much power did the dryer use yesterday
+OTHER | * | * | * | remind me to take the bins out
+OTHER | * | * | * | I think we should paint the kitchen green
+OTHER | * | * | * | thank you very much
+OTHER | * | * | * | what do you mean by that
+OTHER | * | * | * | if it gets too warm close the blinds
+OTHER | * | * | * | please don't open the garage door
+OTHER | * | * | * | yesterday I bought a new lamp for the bedroom
+OTHER | * | * | * | are there any lights on upstairs
+OTHER | * | * | * | turn on the tv and close the blinds
+OTHER | * | * | * | order more coffee
+OTHER | * | * | * | she closed the door and went to the kitchen
+OTHER | * | * | * | how long does the dishwasher take
+OTHER | * | * | * | play the new album by Radiohead
+OTHER | * | * | * | the lights in the office were on all night
+OTHER | * | * | * | can you make the living room nice for a film

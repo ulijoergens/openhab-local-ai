@@ -1,0 +1,5 @@
+target/
+*.pt
+__pycache__/
+items*.json
+utterances*.txt

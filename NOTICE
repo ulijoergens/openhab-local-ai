@@ -1,0 +1,13 @@
+This add-on is not part of the official openHAB distribution. It is written for openHAB, see https://www.openhab.org.
+
+== Declared Project Licenses
+
+This program and the accompanying materials are made available under the terms
+of the Eclipse Public License 2.0 which is available at
+https://www.eclipse.org/legal/epl-2.0/.
+
+== Third-party Content
+
+The model in src/main/resources/command.model was trained in part on MASSIVE 1.1
+(FitzGerald et al., Amazon), https://github.com/alexa/massive,
+licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/.
